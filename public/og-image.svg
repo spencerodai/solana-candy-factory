@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12603e"/>
+      <stop offset="1" stop-color="#062318"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1010" cy="120" r="260" fill="#25965f" opacity="0.25"/>
+  <circle cx="150" cy="560" r="200" fill="#48b37d" opacity="0.18"/>
+  <g transform="translate(90,150)">
+    <circle cx="34" cy="34" r="34" fill="#12603e" stroke="#7ecfa4" stroke-width="3"/>
+    <path d="M34 51c-4.2 0-7.3-3.3-7.3-7.5 0-4.3 4.6-6.5 11.1-6.5 0 6.4-2.1 11.2-3.8 14Z" fill="#7ecfa4"/>
+    <text x="88" y="30" font-family="Georgia, serif" font-size="30" fill="#eefaf3" font-weight="700">Radical Change</text>
+    <text x="88" y="60" font-family="Arial, sans-serif" font-size="18" letter-spacing="6" fill="#7ecfa4" font-weight="700">NETWORK</text>
+  </g>
+  <text x="90" y="360" font-family="Georgia, serif" font-size="66" fill="#ffffff" font-weight="700">Championing behaviour change;</text>
+  <text x="90" y="440" font-family="Georgia, serif" font-size="66" fill="#7ecfa4" font-weight="700">promoting alternatives.</text>
+  <text x="90" y="520" font-family="Arial, sans-serif" font-size="26" fill="#d6f2e1">Practical, lasting solutions to sanitation &amp; climate change in Africa.</text>
+</svg>

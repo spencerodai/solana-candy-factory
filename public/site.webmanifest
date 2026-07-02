@@ -1,0 +1,18 @@
+{
+  "name": "Radical Change Network",
+  "short_name": "RCN",
+  "description": "Championing behaviour change; promoting alternatives. Practical, lasting solutions to sanitation and climate change in Africa.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#eefaf3",
+  "theme_color": "#12603e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
